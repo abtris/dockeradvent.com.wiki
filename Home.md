@@ -8,3 +8,4 @@ Resources links for 2015:
 - https://www.mindmeister.com/389671722/docker-ecosystem
 - https://github.com/docker/docker-bench-security
 - https://fnichol.github.io/dvm/
+- https://getcarina.com/blog/docker-version-manager/
